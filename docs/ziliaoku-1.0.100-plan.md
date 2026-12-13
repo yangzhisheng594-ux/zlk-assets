@@ -343,18 +343,20 @@ cd D:\MovedFromC\Documents_ChatGPT\资料哭
 | 实测速度 | GitHub 直连 105MB B 包约 6.5MB/s；ghfast 镜像较慢，仅作备用 |
 | 安卓 | 本轮只在代码层补齐 ICS/微信/书架/录音修复，APK 未重打，需单开一轮 |
 
-仍未完成，不阻塞使用：200 条网盘真题索引、百度网盘 A/B 兜底分享链接、安卓 1.0.100 APK 重打与新下载二维码。
+仍未完成，不阻塞使用：200 条网盘真题索引、百度网盘 A/B 兜底分享链接、安卓正式下载二维码。
 
-### 安卓空壳（2026-12-14 补）
+### 安卓空壳（2026-12-14 最终）
 
 | 项 | 结果 |
 |---|---|
-| APK | `ziliaoku-1.0.100-android-shell.apk`，71,207,187 字节（约 68MiB） |
+| APK | `ziliaoku-1.0.100-android-shell.apk`，71,211,283 字节（约 68MiB），SHA256 `E93E291C6E71A09BAD8474BE6898C3B289131C7921A7419F66BC165594CE8A66` |
 | versionName / versionCode | `1.0.100` / `10100` |
 | 壳内模型 | `assets/asr`、`assets/spk` 已移出，APK 不含 ONNX 模型 |
 | 语音模型 | `asr-1.0.100-android-arm64.zip`，126,635,746 字节，SHA256 `6839363...EE78`；解压到 `filesDir/models/asr`，zipformer transducer 三件套 |
-| 下载入口 | 录音页检测 `NativeAsr.modelInstalled()`，缺模型弹「下载语音模型」；进度走 `__nativeModelEvent` |
+| 下载入口 | 录音页检测 `NativeAsr.modelInstalled()`，缺模型弹「下载语音模型」；manifest 的 `asrAndroid` 优先 `ghfast.top` / `gh-proxy.com`，GitHub 只做最后兜底 |
 | 原生加载 | `OnlineRecognizer(null, config)` 走 `newFromFile`，不再只认 AssetManager |
+| 首次录音授权 | 网页权限请求先挂起，系统麦克风框同意后直接 grant，不再要求用户点第二次 |
+| ICS | 原生 `readText()` 已恢复；`.ics/.ical` 重新加入可扫描扩展名；课表导入增加「粘贴 ICS 文本」兜底 |
 | 限制 | 安卓 OCR 未接：B 包是 Windows exe，手机不能跑；OCR 只能在 Windows 包测 |
 
 版本管理已纠正：`1.0.x` 可继续 `1.0.100`、`1.0.101`，`1.1.0` 只留给新增功能包；四个版本文件同步改，不再出现 `Cargo.toml=1.0.83`、`package.json=1.0.99`、APK 默认 `0.2.0` 的撞车。
