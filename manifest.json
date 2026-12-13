@@ -6,8 +6,8 @@
     "asr": {
       "label": "语音包 A",
       "file": "asr-1.0.100-win-x64.exe",
-      "size": 0,
-      "sha256": "",
+      "size": 364741601,
+      "sha256": "f29b871dccdc77d4b9a90784b86cc24a89d197b029e6f106890ce96decc0b124",
       "urls": [
         "https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-win-x64.exe",
         "https://ghfast.top/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-win-x64.exe",
@@ -17,8 +17,8 @@
     "ocr": {
       "label": "OCR 包 B",
       "file": "ocr-1.0.100-win-x64.exe",
-      "size": 0,
-      "sha256": "",
+      "size": 105391259,
+      "sha256": "2ea4f7cdcfa270a2a8a877cbedabfbb4a5ddf3d7fa29e5c65f8d84b854f6f794",
       "urls": [
         "https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ocr-1.0.100-win-x64.exe",
         "https://ghfast.top/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ocr-1.0.100-win-x64.exe",
