@@ -1,0 +1,37 @@
+{
+  "version": "1.0.100",
+  "updated": "2026-12-14",
+  "note": "壳本体不放这里，壳走公众号二维码分发；这里只放需要按需下载的 A(ASR) / B(OCR) 两个包，以及真题索引。",
+  "packages": {
+    "asr": {
+      "label": "语音包 A",
+      "file": "asr-1.0.100-win-x64.exe",
+      "size": 0,
+      "sha256": "",
+      "urls": [
+        "https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-win-x64.exe",
+        "https://ghfast.top/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-win-x64.exe",
+        "https://gh-proxy.com/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-win-x64.exe"
+      ]
+    },
+    "ocr": {
+      "label": "OCR 包 B",
+      "file": "ocr-1.0.100-win-x64.exe",
+      "size": 0,
+      "sha256": "",
+      "urls": [
+        "https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ocr-1.0.100-win-x64.exe",
+        "https://ghfast.top/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ocr-1.0.100-win-x64.exe",
+        "https://gh-proxy.com/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ocr-1.0.100-win-x64.exe"
+      ]
+    }
+  },
+  "index": {
+    "label": "真题索引",
+    "urls": [
+      "https://raw.githubusercontent.com/yangzhisheng594-ux/zlk-assets/main/index.json",
+      "https://ghfast.top/https://raw.githubusercontent.com/yangzhisheng594-ux/zlk-assets/main/index.json"
+    ],
+    "note": "壳内自带一份默认索引，启动时拉这个地址覆盖本地；拉不到就继续用内置的。"
+  }
+}
