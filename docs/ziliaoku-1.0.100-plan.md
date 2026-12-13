@@ -3,7 +3,7 @@
 生成时间：2026-12-14
 用途：本文件是**唯一**上下文。接手方读完这一份就能写代码，不需要其它聊天记录。
 状态：所有决策已敲定；剩余未办事项集中在第 13 节。
-进度：**T1–T8 已完成**（2026-12-14）。最终源码 commit `24678e`；1.0.100 安装包 21,679,504 字节已上传 release。T2 壳内真题删除；T3 按需包下载器 + `PkgGate` + Rust `rain_asr_restart`；T4 A 包 364.7MB / B 包 105.4MB 已上传 `zlk-assets` release `pkgs`，manifest 写入 size/sha256；T5 `paperParser.ts` 支持 PDF 文本层 / Word / 文本 / 图片 OCR；T6 `PaperImport` 导入与答案校正；T7 本地试卷写入 `papers` 与 `questions`，复盘/错题本可认；T8 `tsc`、`vite build`、`cargo check`、NSIS 打包与启动冒烟均通过。桌面端下载改为 Rust 调系统 `curl`，绕开 GitHub release 无 CORS 的问题。
+进度：**T1–T8 已完成**（2026-12-14）。最终源码 commit `4682dbc`；Windows 1.0.100 安装包 21,679,504 字节已上传 release；安卓空壳 71,207,187 字节已上传 `pkgs`。T2 壳内真题删除；T3 按需包下载器 + `PkgGate` + Rust `rain_asr_restart`；T4 A 包 364.7MB / B 包 105.4MB 已上传 `zlk-assets` release `pkgs`，manifest 写入 size/sha256；T5 `paperParser.ts` 支持 PDF 文本层 / Word / 文本 / 图片 OCR；T6 `PaperImport` 导入与答案校正；T7 本地试卷写入 `papers` 与 `questions`，复盘/错题本可认；T8 `tsc`、`vite build`、`cargo check`、NSIS 打包与启动冒烟均通过。桌面端下载改为 Rust 调系统 `curl`，绕开 GitHub release 无 CORS 的问题。
 
 ---
 
@@ -23,7 +23,7 @@
 | 语音引擎包 | `asr-1.0.98-win-x64.exe`，417,415,769 字节，**内含 OCR**，需在 1.0.100 拆出 |
 | 源码根 | `D:\MovedFromC\Documents_ChatGPT\资料哭` |
 | 构建暂存 | `E:\zlk-build`（含 node_modules、target） |
-| 安卓端 | 238MB，本轮不动，单开一轮 |
+| 安卓端 | 1.0.100 空壳 68MiB，含 Web UI/ONNX 运行时；ASR 模型 126.6MB 按需下载；不含 OCR |
 
 ---
 
