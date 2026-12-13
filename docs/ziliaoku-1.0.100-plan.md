@@ -17,7 +17,7 @@
 
 | 事 | 事实 |
 |---|---|
-| 现版本 | 1.0.99，安装在 `D:\资料哭\` |
+| 现版本 | 改造前基线 1.0.99；当前开发版统一为 **1.0.100**，`versionCode=10100`（不占 1.1.0 的 11100） |
 | 1.0.99 安装包 | `D:\资料哭\资料哭-1.0.99-待测-windows-x64-setup.exe`，22,676,406 字节，SHA256 `D74A1EFE84637F774FD09D2D71507E977D340E0DE24E5E24A269F8504BEB8AAF` |
 | 旧 1.0.98 包 | 443,988,483 字节（423.4MB） |
 | 语音引擎包 | `asr-1.0.98-win-x64.exe`，417,415,769 字节，**内含 OCR**，需在 1.0.100 拆出 |
@@ -344,4 +344,18 @@ cd D:\MovedFromC\Documents_ChatGPT\资料哭
 | 安卓 | 本轮只在代码层补齐 ICS/微信/书架/录音修复，APK 未重打，需单开一轮 |
 
 仍未完成，不阻塞使用：200 条网盘真题索引、百度网盘 A/B 兜底分享链接、安卓 1.0.100 APK 重打与新下载二维码。
+
+### 安卓空壳（2026-12-14 补）
+
+| 项 | 结果 |
+|---|---|
+| APK | `ziliaoku-1.0.100-android-shell.apk`，71,207,187 字节（约 68MiB） |
+| versionName / versionCode | `1.0.100` / `10100` |
+| 壳内模型 | `assets/asr`、`assets/spk` 已移出，APK 不含 ONNX 模型 |
+| 语音模型 | `asr-1.0.100-android-arm64.zip`，126,635,746 字节，SHA256 `6839363...EE78`；解压到 `filesDir/models/asr`，zipformer transducer 三件套 |
+| 下载入口 | 录音页检测 `NativeAsr.modelInstalled()`，缺模型弹「下载语音模型」；进度走 `__nativeModelEvent` |
+| 原生加载 | `OnlineRecognizer(null, config)` 走 `newFromFile`，不再只认 AssetManager |
+| 限制 | 安卓 OCR 未接：B 包是 Windows exe，手机不能跑；OCR 只能在 Windows 包测 |
+
+版本管理已纠正：`1.0.x` 可继续 `1.0.100`、`1.0.101`，`1.1.0` 只留给新增功能包；四个版本文件同步改，不再出现 `Cargo.toml=1.0.83`、`package.json=1.0.99`、APK 默认 `0.2.0` 的撞车。
 | 腾讯云 6 个月免费额度到期 | 到期前删文件，或每月约 0.13 元 |
