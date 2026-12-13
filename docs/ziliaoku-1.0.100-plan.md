@@ -3,6 +3,7 @@
 生成时间：2026-12-14
 用途：本文件是**唯一**上下文。接手方读完这一份就能写代码，不需要其它聊天记录。
 状态：所有决策已敲定；剩余未办事项集中在第 13 节。
+进度：**T1–T8 已完成**（2026-12-14）。最终源码 commit `24678e`；1.0.100 安装包 21,679,504 字节已上传 release。T2 壳内真题删除；T3 按需包下载器 + `PkgGate` + Rust `rain_asr_restart`；T4 A 包 364.7MB / B 包 105.4MB 已上传 `zlk-assets` release `pkgs`，manifest 写入 size/sha256；T5 `paperParser.ts` 支持 PDF 文本层 / Word / 文本 / 图片 OCR；T6 `PaperImport` 导入与答案校正；T7 本地试卷写入 `papers` 与 `questions`，复盘/错题本可认；T8 `tsc`、`vite build`、`cargo check`、NSIS 打包与启动冒烟均通过。桌面端下载改为 Rust 调系统 `curl`，绕开 GitHub release 无 CORS 的问题。
 
 ---
 
@@ -326,4 +327,21 @@ cd D:\MovedFromC\Documents_ChatGPT\资料哭
 | 网盘链接失效 | 同一科目多条备用（本轮不做，留字段）；失效上报入口（本轮只记本地） |
 | 镜像站跑路 | 源池三个，配置可远端更新 |
 | 扫描件切歪 | 校正界面为必选，不是可选项 |
+
+---
+
+## 十五、实际交付状态（2026-12-14）
+
+| 项 | 结果 |
+|---|---|
+| Windows 安装包 | `ziliaoku-1.0.100-win-x64-setup.exe`，21,679,504 字节 |
+| SHA256 | `11DDD08DE1E6F7227D357F1C9A8ACCD36474AFFD1D6842C6C81670DA4572C602` |
+| Release | `https://github.com/yangzhisheng594-ux/ziliaoku/releases/tag/v1.0.100` |
+| A 包 | `asr-1.0.100-win-x64.exe`，364,741,601 字节，SHA256 `F29B871DCCDC77D4B9A90784B86CC24A89D197B029E6F106890CE96DECC0B124` |
+| B 包 | `ocr-1.0.100-win-x64.exe`，105,391,259 字节，SHA256 `2EA4F7CDCFA270A2A8A877CBEDABFBB4A5DDF3D7FA29E5C65F8D84B854F6F794` |
+| 下载链路 | WebView 不能直接 fetch GitHub release（无 `Access-Control-Allow-Origin`）；Rust 命令 `rain_download_package` 调 `C:\Windows\System32\curl.exe`，按 manifest 多源顺序下载、`-C -` 断点续传、大小校验后落位 `AppLocalData/packages/{asr|ocr}-connector.exe` |
+| 实测速度 | GitHub 直连 105MB B 包约 6.5MB/s；ghfast 镜像较慢，仅作备用 |
+| 安卓 | 本轮只在代码层补齐 ICS/微信/书架/录音修复，APK 未重打，需单开一轮 |
+
+仍未完成，不阻塞使用：200 条网盘真题索引、百度网盘 A/B 兜底分享链接、安卓 1.0.100 APK 重打与新下载二维码。
 | 腾讯云 6 个月免费额度到期 | 到期前删文件，或每月约 0.13 元 |
