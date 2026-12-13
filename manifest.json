@@ -28,8 +28,8 @@
     "asrAndroid": {
       "label": "安卓语音模型",
       "file": "asr-1.0.100-android-arm64.zip",
-      "size": 218456170,
-      "sha256": "42c6950b78fa37d85e17ac3223d89369329d1f9ff4b7eefae67f14a2eee3d5a8",
+      "size": 126635746,
+      "sha256": "6839363bde6ed854a91cc28ba7e47c126cfb6b95a45efe13de26159fb651ee78",
       "urls": [
         "https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-android-arm64.zip",
         "https://ghfast.top/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/asr-1.0.100-android-arm64.zip",
