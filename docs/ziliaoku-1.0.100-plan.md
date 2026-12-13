@@ -3,7 +3,7 @@
 生成时间：2026-12-14
 用途：本文件是**唯一**上下文。接手方读完这一份就能写代码，不需要其它聊天记录。
 状态：所有决策已敲定；剩余未办事项集中在第 13 节。
-进度：**T1–T8 已完成**（2026-12-14）。最终源码 commit `3e34311`；Windows 1.0.100 安装包 21,679,504 字节已上传 release；安卓空壳 71,207,187 字节已上传 `pkgs`。T2 壳内真题删除；T3 按需包下载器 + `PkgGate` + Rust `rain_asr_restart`；T4 A 包 364.7MB / B 包 105.4MB 已上传 `zlk-assets` release `pkgs`，manifest 写入 size/sha256；T5 `paperParser.ts` 支持 PDF 文本层 / Word / 文本 / 图片 OCR；T6 `PaperImport` 导入与答案校正；T7 本地试卷写入 `papers` 与 `questions`，复盘/错题本可认；T8 `tsc`、`vite build`、`cargo check`、NSIS 打包与启动冒烟均通过。桌面端下载改为 Rust 调系统 `curl`，绕开 GitHub release 无 CORS 的问题。
+进度：**T1–T8 已完成**（2026-12-14）。最终源码 commit `b079d7c`；Windows 1.0.100 安装包 21,679,504 字节已上传 release；安卓空壳 71,211,283 字节已上传 `pkgs`。T2 壳内真题删除；T3 按需包下载器 + `PkgGate` + Rust `rain_asr_restart`；T4 A 包 364.7MB / B 包 105.4MB 已上传 `zlk-assets` release `pkgs`，manifest 写入 size/sha256；T5 `paperParser.ts` 支持 PDF 文本层 / Word / 文本 / 图片 OCR；T6 `PaperImport` 导入与答案校正；T7 本地试卷写入 `papers` 与 `questions`，复盘/错题本可认；T8 `tsc`、`vite build`、`cargo check`、NSIS 打包与启动冒烟均通过。桌面端下载改为 Rust 调系统 `curl`，绕开 GitHub release 无 CORS 的问题。
 
 ---
 
