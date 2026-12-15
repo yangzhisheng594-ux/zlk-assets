@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./app-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="资料哭，个人本地知识资料库" />
+    <title>资料哭</title>
+    <style>#boot-fallback{z-index:1;background:#fbfcfa;position:fixed;top:0;bottom:0;left:0;right:0}#boot-fallback.boot-fail{color:#202124;flex-direction:column;justify-content:center;align-items:center;gap:14px;font:15px/1.6 -apple-system,PingFang SC,Microsoft YaHei,sans-serif;display:flex}#boot-fallback button{color:#fff;background:#2e7be9;border:0;border-radius:21px;height:42px;padding:0 22px;font-size:15px}#boot-fallback small{color:#8a8f98;text-align:center;max-width:82vw;font-size:12px}</style>
+    <script type="module" crossorigin src="./assets/index-Bv0BSLMf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BCiCTKAo.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-Dflc06YU.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DS91Vq9V.css">
+  </head>
+  <body>
+    <div id="boot-fallback"></div>
+    <div id="root"></div>
+    <script>
+      // 白屏兜底：6 秒还没渲染出东西，就给一句话和一颗按钮，别让人对着纯白发呆
+      window.setTimeout(function () {
+        var root = document.getElementById('root')
+        var boot = document.getElementById('boot-fallback')
+        if (!boot) return
+        if (root && root.children.length) { boot.remove(); return }
+        boot.className = 'boot-fail'
+        boot.innerHTML = '<span>界面没能打开</span><small>刚更新完的话，点一下重新加载通常就好了</small><button onclick="location.reload()">重新加载</button>'
+      }, 6000)
+      window.addEventListener('error', function (event) {
+        var root = document.getElementById('root')
+        if (root && root.children.length) return
+        var boot = document.getElementById('boot-fallback')
+        if (!boot) return
+        var text = String((event && event.message) || '未知错误').slice(0, 80)
+        boot.className = 'boot-fail'
+        boot.innerHTML = '<span>界面出错了</span><small>' + text + '</small><button onclick="location.reload()">重新加载</button>'
+      })
+    </script>
+  </body>
+</html>
